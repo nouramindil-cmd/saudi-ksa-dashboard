@@ -1,5 +1,131 @@
 [
  {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "labor",
+  "metric": "gosi_saudi",
+  "name": "مشتركو التأمينات السعوديون",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "labor",
+  "metric": "gosi_nonsaudi",
+  "name": "مشتركو التأمينات غير السعوديين",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "labor",
+  "metric": "gosi_total",
+  "name": "المشتركون على رأس العمل (التأمينات)",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "labor",
+  "metric": "civil_service",
+  "name": "العاملون في الخدمة المدنية",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "labor",
+  "metric": "gosi_new",
+  "name": "المشتركون الجدد خلال الربع",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "tourism",
+  "metric": "hotels",
+  "name": "الفنادق المرخصة",
+  "regions_changed": 11,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-29"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "tourism",
+  "metric": "serviced_apartments",
+  "name": "الشقق المخدومة ومرافق الضيافة الأخرى",
+  "regions_changed": 11,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-29"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "gosi_f_saudi",
+  "name": "مشتركات التأمينات السعوديات",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "gosi_f_nonsaudi",
+  "name": "مشتركات التأمينات غير السعوديات",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "gosi_f_total",
+  "name": "إجمالي المشتركات في التأمينات",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "gosi_all_total",
+  "name": "إجمالي المشتركين ذكوراً وإناثاً (للمقارنة)",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "civil_f_saudi",
+  "name": "موظفات الخدمة المدنية السعوديات",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "civil_f_total",
+  "name": "إجمالي موظفات الخدمة المدنية",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
+  "at": "2027-01-01T09:57:32Z",
+  "category": "women",
+  "metric": "gosi_new_f",
+  "name": "المشتركات الجدد خلال الربع",
+  "regions_changed": 13,
+  "period": "2026 الربع الثالث",
+  "source_date": "2026-12-31"
+ },
+ {
   "at": "2026-10-23T07:38:08Z",
   "category": "real_estate",
   "metric": "repi",
